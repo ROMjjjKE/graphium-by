@@ -651,7 +651,7 @@ summary{font-family:'Lora',serif;font-weight:700}
 /* полировка: ритм, золотые акценты, мягкие тени */
 .sec__h .mono{display:inline-flex;align-items:center;gap:10px}
 .sec__h .mono::before{content:"";width:26px;height:2px;background:#C08A2E;flex:none}
-h2{font-size:clamp(26px,3.4vw,42px);line-height:1.08}
+.sec__h h2,h2{font-size:clamp(26px,3.4vw,42px);line-height:1.08}
 .sec__h p{max-width:52em}
 .card{transition:transform .25s ease,box-shadow .25s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(36,26,28,.10)}
