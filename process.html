@@ -7,7 +7,7 @@
 <meta name="description" content="Процесс производства наружной рекламы в Бресте: разговор, замер, бесплатный эскиз, изготовление, монтаж и сдача объекта.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <style>
-:root{--paper:#FFF9F4;--ink:#241A1C;--ink2:#6B5A5C;--sun:#E8C07A;--coral:#8C1D3F;--sky:#74162F;--line:#EDDCD2}
+:root{--paper:#FFFCF7;--ink:#241A1C;--ink2:#6B5A5C;--sun:#E8C07A;--coral:#8C1D3F;--sky:#74162F;--line:#EDDCD2}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -588,22 +588,23 @@ h3{font-family:'Lora',serif;font-weight:700;font-size:19px}
 .nav__in a{font-size:15.5px;font-weight:600}
 .nav__in a[aria-current="page"]{border-color:var(--coral)}
 @media(max-width:1040px){.nav{display:none}}
-.btn{background:#74162F;color:#fff;border-radius:999px;box-shadow:0 4px 0 #5A1024}
+.btn{background:#B4194D;color:#fff;border-radius:999px;box-shadow:0 4px 0 #8C1139}
 .btn--ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
-.badge b{color:var(--coral)}
-.sec__h h2 em{font-style:normal;color:var(--coral)}
+.badge b{color:#B4194D}
+.sec__h h2 em{font-style:normal;color:#B4194D}
 .kick{background:#F7E6DE;color:#74162F;border:1px solid #EFD6C8;border-radius:999px;padding:8px 14px;font:500 11.5px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
 /* герой: фото во всю ширину и кремовая «плита» снизу, наезжающая на снимок */
 .gx{position:relative;background:var(--paper)}
-.gx__ph{height:clamp(300px,50vw,600px);overflow:hidden}
-.gx__ph img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
-.gx__plate{position:relative;margin-top:clamp(-170px,-13vw,-60px);background:var(--paper);border-radius:30px 30px 0 0;box-shadow:0 -22px 60px rgba(36,26,28,.14);padding:clamp(24px,3.4vw,46px) 0 0}
-.gx__in{display:grid;gap:14px;max-width:min(940px,100%)}
-.gx h1{color:var(--ink);max-width:17em}
-.gx h1 em{font-style:normal;color:var(--coral)}
-.gx .lead{color:var(--ink2);font-size:clamp(15.5px,1.5vw,19px);max-width:36em}
-.gx__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
-.gx__rule{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,34px);border-top:1px solid var(--line);margin-top:clamp(16px,2.4vw,26px);padding-top:16px}
+.gx__ph{position:relative;height:clamp(320px,46vw,580px);overflow:hidden;background:#EFE6DE}
+.gx__ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.gx__ph::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:46%;background:linear-gradient(180deg,rgba(255,252,247,0) 0%,rgba(255,252,247,.72) 58%,#FFFCF7 100%);pointer-events:none}
+.gx__plate{position:relative;background:var(--paper);padding:0 0 clamp(20px,2.8vw,34px)}
+.gx__in{display:grid;gap:14px;max-width:min(960px,100%);margin-top:clamp(-30px,-2.6vw,-12px)}
+.gx h1{color:var(--ink);max-width:17em;font-size:clamp(30px,4.6vw,58px);line-height:1.05}
+.gx h1 em{font-style:normal;color:#B4194D}
+.gx .lead{color:#4A3B3E;font-size:clamp(15.5px,1.5vw,19px);max-width:36em}
+.gx__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.gx__rule{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,34px);border-top:1px solid var(--line);margin-top:clamp(14px,2.2vw,24px);padding-top:16px}
 .gx__rule div{display:grid;gap:2px}
 .gx__rule b{font:700 16px/1.2 'Lora',serif;color:var(--ink)}
 .gx__rule span{font:500 11.5px/1.3 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
@@ -648,7 +649,8 @@ table.tbl tr:last-child td{border-bottom:0}
 details{border-bottom:1px solid var(--line)}
 summary{font-family:'Lora',serif;font-weight:700}
 @media(max-width:900px){
- .gx__plate{margin-top:clamp(-90px,-11vw,-46px);border-radius:24px 24px 0 0}
+ .gx__ph{height:clamp(240px,50vw,360px)}
+ .gx__in{margin-top:-14px}
  .brf{grid-template-columns:1fr}
  .brf__out{position:static}
  .brf__size input{width:100%}
