@@ -656,6 +656,21 @@ summary{font-family:'Lora',serif;font-weight:700}
  .brf__size input{width:100%}
  .brf__size label{flex:1 1 120px}
 }
+/* полировка: ритм, золотые акценты, мягкие тени */
+.sec__h .mono{display:inline-flex;align-items:center;gap:10px}
+.sec__h .mono::before{content:"";width:26px;height:2px;background:#C08A2E;flex:none}
+h2{font-size:clamp(26px,3.4vw,42px);line-height:1.08}
+.sec__h p{max-width:52em}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(36,26,28,.10)}
+.badge{border-top:2px solid #C08A2E;border-radius:14px}
+.badge b{font-family:'Lora',serif;font-size:19px}
+.cta{background:linear-gradient(118deg,#8C1139,#B4194D 62%,#C08A2E 150%)}
+.ft{background:#2A1B1F}
+.tbl th{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#6B5A5C}
+.tbl tr:hover td{background:#FFF7F1}
+details summary{cursor:pointer}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Onest:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
